@@ -11,7 +11,7 @@ Il gioco offre un'esperienza di esplorazione e sul combattimento all'interno di 
 * **Classifica e persistenza JSON:** Il salvataggio dei dati della partita nel file Json avvengono solo in caso di vittoria del giocatore. La classifica ordina i giocatori prima per nemici sconfitti (in ordine decrescente) e poi per tempo impiegato (in ordine crescente).
 * **Controlli per movimento:** All'interno del gioco sono stati sviluppati diversi controlli per curare il movimento dell'Eroe; è possibile muoversi sulla mappa di gioco attraverso le frecce direzionali o con i tasti WASD.
 
-# Requisiti Architetturali
+## **2.Requisiti Architetturali**
 Il progetto è stato sviluppato in conformità con i requisiti del corso di *Metodologie di Programmazione/Modellazione della Conoscenza*, adottando:
 
 * **Pattern MVC (Model-View-Controller):** Separazione netta delle responsabilità. Il Model non deve dipendere da JavaFx, la View gestisce solo l'interfaccia grafica ed espone le callback, mentre il Controller coordina il flusso di gioco.
