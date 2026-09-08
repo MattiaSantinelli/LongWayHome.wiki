@@ -30,3 +30,11 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
     - 'LeaderboardView': Tabella di visualizzazione dei punteggi e delle partite passate.
 
 ### **Controller**
+* **Responsabilità:** Agisce da coordinatore (ponte) tra il Model e le View.
+* **Gestione Flusso:** Intercetta gli eventi sollevati dalla View, aggiorna gli stati interni del Model, gestisce i timer di gioco ('Timeline') e determina il passaggio tra le varie schermate ('Stage').
+* **Classi principali:**
+    - 'GameController': Orchestrazione principale dell'intero ciclo di vita dell'applicazione.
+
+---
+
+## 2. Principi SOLID e Design Pattern Applicativi
