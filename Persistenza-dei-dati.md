@@ -11,6 +11,8 @@ La rappresentazione dei dati da salvare è affidata alla classe 'SaveData', situ
 * **Data Transfer Object (DTO):** La classe funge da contenitore di dati disaccopiato sia dalla logica di business che dalla grafica.
 * **Immutabilità:** Tutti i campi ('playerName', 'timeElapsedSeconds', `defeatedEnemies`, `timestamp) sono dichiarati 'final' per garantire la sicurezza dei dati e prevenire modifiche accidentali dopo la loro creazione.
 
+---
+
 ## 2. Gestione I/O
 
 Le operazioni di lettura e scrittura su disco sono gestite in modo centralizzato dalla classe 'SaveManager'.
@@ -23,6 +25,8 @@ Le operazioni di lettura e scrittura su disco sono gestite in modo centralizzato
 * Quando l'Eroe raggiunge la casella Casa, il 'GameController' gestisce la vittoria.
 * Viene richiamato il metodo 'SaveManager.salvaPartita(...)' passando il nome del giocatore, il tempo trascorso e i nemici sconfitti
 * I dati vengono convertiti e scritti nel file JSON di persistenza.
+
+---
 
 ## 3. Visualizzazione dei Dati
 
