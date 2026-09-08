@@ -1,0 +1,2 @@
+- Estensione piattaforme
+- Nuove funzionalità
