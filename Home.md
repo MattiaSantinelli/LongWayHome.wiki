@@ -7,3 +7,11 @@ Il gioco offre un'esperienza di esplorazione e combattimento all'interno di una 
 Durante i combattimenti l'eroe protagonista potrà attaccare ma anche difendersi, ma dovrà stare attento e fare il prima possibile perché ogni 30 secondi di gioco le creature migliorano le proprie caratteristiche (HP vita e punti danno). E' prevista anche una logica per il miglioramento delle caratteristiche dell'eroe ogni 3 nemici sconfitti.
 
 Il progetto è stato realizzato applicando le specifiche richieste dai professori per l'esame di Modellazione e gestione della Conoscenza (Principi SOLID, pattern MVC, salvataggio su file).
+
+##Meccaniche di gioco
+
+---
+
+##Requisiti Architetturali
+
+---
