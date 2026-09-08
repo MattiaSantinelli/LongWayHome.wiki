@@ -1,0 +1,2 @@
+- Organizzazione dati (SaveData)
+- Descrizione del SaveManager
