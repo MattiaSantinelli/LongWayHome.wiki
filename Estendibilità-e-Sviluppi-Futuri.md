@@ -6,6 +6,10 @@ La progettazione dell'applicazione è stata guidata dall'obiettivo di garantire 
 
 ## 1. Meccanismi di Estendibilità del Codice
 
+---
+
 ## 2. Portabilità su Altre Piattaforme
+
+---
 
 ## 3. Sviluppi Futuri e Release Successive
