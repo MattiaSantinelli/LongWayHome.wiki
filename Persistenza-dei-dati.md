@@ -18,6 +18,12 @@ Le operazioni di lettura e scrittura su disco sono gestite in modo centralizzato
 * **Disaccopiamento (SRP):** Il 'SaveManager' si occupa esclusivamente dell'I/O. Il 'GameController' invoca semplicemente i metodi di salvataggio al momento della vittoria dell'Eroe senza doversi occupare dei dettagli di formattazione o di gestione dei file.
 * **Gestione degli Errori:** Le operazioni di I/O gestiscono le eccezioni in modo sicuro, garantendo che eventuali errori di scrittura non causino il blocco dell'applicazione.
 
+### **Flusso di Salvataggio**
+
+* Quando l'Eroe raggiunge la casella Casa, il 'GameController' gestisce la vittoria.
+* Viene richiamato il metodo 'SaveManager.salvaPartita(...)' passando il nome del giocatore, il tempo trascorso e i nemici sconfitti
+* I dati vengono convertiti e scritti nel file JSON di persistenza.
+
 ## 3. Visualizzazione dei Dati
 
 La schermata della classifica trasforma i dati grezzi memorizzati nei file JSON in informazioni visive per l'utente:
