@@ -17,6 +17,16 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
     - 'Enemy': Rappresenta le entità nemiche con statistiche , percorsi delle risorse visive e intervalli di attacco.
     - 'SaveData': Data Transfer Object (DTO) immutabile che modella i dati statistici delle partite da salvare.
     - 'SaveManager': Classe di utilità che gestisce le operazioni di lettura e scrittura sul file Json per la persistenza dei dati di gioco. 
+
 ### **View**
+* **Responsabilità:** Gestisce la resa visiva dei componenti grafici JavaFx, i layout e l'interazione diretta con l'utente.
+* **Inversione del Controllo:** Le classi della View non contengono alcuna logica di business o decisionale. Non elaborano dati ma espongono dei meccanismi di callback che delegano la gestione degli eventi esterni al Controller.
+* **Classi principali:**
+    - 'WelcomeView': Schermata di avvio e inserimento nome giocatore.
+    - 'GameView': Rappresentazione grafica della grigia di gioco (10x10) e dei movimenti.
+    - 'CombatView': Interfaccia di combattimento in tempo reale (barre vita, pulsanti d'azione).
+    - 'WinView': Schermata finale per la vittoria.
+    - 'EndView': Schermata finale per la sconfitta.
+    - 'LeaderboardView': Tabella di visualizzazione dei punteggi e delle partite passate.
 
 ### **Controller**
