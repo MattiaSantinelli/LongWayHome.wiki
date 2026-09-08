@@ -19,3 +19,8 @@ Le operazioni di lettura e scrittura su disco sono gestite in modo centralizzato
 * **Gestione degli Errori:** Le operazioni di I/O gestiscono le eccezioni in modo sicuro, garantendo che eventuali errori di scrittura non causino il blocco dell'applicazione.
 
 ## 3. Visualizzazione dei Dati
+
+La schermata della classifica trasforma i dati grezzi memorizzati nei file JSON in informazioni visive per l'utente:
+
+* Al momento dell'apertura della Classifica Il 'GameController' richiede a 'SaveManager' il caricamento di tutte le partite salvate.
+* La 'LeaderboardView' riceve la lista di oggetti 'SaveData' e la visualizza all'interno di una tabella o lista formattata.
