@@ -13,6 +13,12 @@ In conformità con i requisiti di trasparenza stabiliti per la valutazione del p
 ### **GitHub Copilot (Google)**
 * **Autocompletamento del Codice:** Utilizzato all'interno dell'IDE per velocizzare la stesura di blocchi di codice ripetitivi (getter, setter, costruttori e strutture dati di base).
 * **Efficienza di Sviluppo:** Impiegato per ridurre il boilerplate code, consentendo di focalizzare l'attenzione sulla logica architetturale e sull'applicazione dei principi SOLID.
+
+### **Gemini (Google)**
+* **Debug e Gestione Errori:** Utilizzato per analizzare stack trace, chiarire errori di compilazione/runtime (gestione import, dipendenze Gradle, eccezioni di I/O).
+* **Revisione Architetturale e Refactoring:** Consultato per validare l'organizzazione dei package, la separazione delle responsabilità tra Model, View e Controller, e l'impostazione della persistenza dei dati (JSON).
+* **Bozze Algoritmiche:** Impiegato per la stesura iniziale della logica dei timer di combattimento (`Timeline`), della gestione dello stato di gioco e del sistema di lettura/scrittura della classifica (`SaveManager`).
+
 ---
 
 ## 2. Dichiarazione di Responsabilità e Controllo Umano
