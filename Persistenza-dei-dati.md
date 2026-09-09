@@ -17,7 +17,7 @@ La rappresentazione dei dati da salvare è affidata alla classe `SaveData`, situ
 
 Le operazioni di lettura e scrittura su disco sono gestite in modo centralizzato dalla classe `SaveManager`.
 * **Formato di memorizzazione:** I dati vengono serializzati e memorizzati in formato JSON.
-* **Disaccopiamento (SRP):** Il `SaveManager` si occupa esclusivamente dell'I/O. Il `GameController` invoca semplicemente i metodi di salvataggio al momento della vittoria dell'Eroe senza doversi occupare dei dettagli di formattazione o di gestione dei file.
+* **Disaccoppiamento (SRP):** Il `SaveManager` si occupa esclusivamente dell'I/O. Il `GameController` invoca semplicemente i metodi di salvataggio al momento della vittoria dell'Eroe senza doversi occupare dei dettagli di formattazione o di gestione dei file.
 * **Gestione degli Errori:** Le operazioni di I/O gestiscono le eccezioni in modo sicuro, garantendo che eventuali errori di scrittura non causino il blocco dell'applicazione.
 
 ### **Flusso di Salvataggio**
