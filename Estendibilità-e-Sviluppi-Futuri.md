@@ -24,3 +24,9 @@ Il progetto rispetta i requisiti di estendibilità multi-dispositivo grazie alla
 ---
 
 ## 3. Sviluppi Futuri e Release Successive
+
+Per le versioni successive dell'applicativo sono state individuate le seguenti evoluzioni naturali:
+
+* **Sistema di Inventario e Oggetti:** Implementazione di una classe 'Item' per consentire all'Eroe di raccogliere equipaggiamenti, armi o pozioni dalla mappa.
+* **Mappe Dinamiche e Livelli Progressivi:** Generazione di mappe con dimensioni variabili e ostacoli non attraversabili prima di raggiungere la Casa.
+* **Persistenza su Database/Cloud:** Estensione del `SaveManager` per supportare il salvataggio dei punteggi su database remoti o database relazionali locale tramite pattern DAO.
