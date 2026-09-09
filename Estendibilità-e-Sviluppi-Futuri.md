@@ -7,7 +7,7 @@ La progettazione dell'applicazione è stata guidata dall'obiettivo di garantire 
 ## 1. Meccanismi di Estendibilità del Codice
 
 ### **Introduzione di Nuovi Elementi sulla Mappa**
-La mappa di gioco è rappresentata da una matrice logica disaccoppiata dalla griglia grafica 'GameView'. Questo permette di inserire facilmente nuovi oggetti interattivi (es. *Casse del tesoro*, *Cura/Pozioni*, *Trappole*, *Soldi per migliorare l'equipaggiamento*):
+La mappa di gioco è rappresentata da una matrice logica disaccoppiata dalla griglia grafica `GameView`. Questo permette di inserire facilmente nuovi oggetti interattivi (es. *Casse del tesoro*, *Cura/Pozioni*, *Trappole*, *Soldi per migliorare l'equipaggiamento*):
 * E' sufficiente estendere il metodo di controllo delle caselle nel Controller per gestire la nuova stringa/identificatore ed eseguire la relativa azione di gioco.
 
 ---
