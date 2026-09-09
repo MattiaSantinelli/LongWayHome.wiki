@@ -22,3 +22,9 @@ In conformità con i requisiti di trasparenza stabiliti per la valutazione del p
 ---
 
 ## 2. Dichiarazione di Responsabilità e Controllo Umano
+
+L'Intelligenza Artificiale è stata impiegata esclusivamente con funzione di **supporto, affiancamento e ottimizzazione del flusso di lavoro**.
+
+* **Analisi Critica:** Nessun blocco di codice generato degli strumenti di AI è stato integrato acriticamente. Ogni soluzione suggerita è stata analizzata, compresa e revisionata nei dettagli. 
+* **Test e Integrazione:** Il codice è stato testato, modificato e adattato manualmente dall'autore del progetto per garantire la piena aderenza alle specifiche del corso (struttura del package, vincoli MVC, conformità ai principi di progettazione software). 
+* **Titolarità del Progetto:** La comprensione profonda della logica di dominio, dell'architettura e delle scelte implementative rimane interamente in capo all'autore del progetto. 
