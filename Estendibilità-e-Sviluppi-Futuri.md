@@ -14,6 +14,13 @@ La mappa di gioco è rappresentata da una matrice logica disaccoppiata dalla gri
 
 ## 2. Portabilità su Altre Piattaforme
 
+Il progetto rispetta i requisiti di estendibilità multi-dispositivo grazie alla rigida separazione architetturale MVC:
+
+* **Model Agnostico:** Il pacchetto 'Model' (`Character`, `Hero`, `Enemy`, `SaveData`) non ha alcuna dipendenza dalle librerie grafiche JavaFx. Può essere riutilizzato senza alcuna modifica in:
+  - Un'applicazione Web.
+  - Un'applicazione Mobile Android.
+  - Un'applicazione a riga di comando (CLI) per testing rapido.
+* **Sostituzione delle strato View:** Poiché la View comunica con il Controller esclusivamente tramite callback/listener (`setOn...Listener`), l'interfaccia JavaFx può essere sostituita da un'altra tecnologia di frontend lasciando inalterata la logica dei controllori e delle entità.
 ---
 
 ## 3. Sviluppi Futuri e Release Successive
