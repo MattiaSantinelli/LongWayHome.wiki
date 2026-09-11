@@ -15,7 +15,7 @@ In conformità con i requisiti di trasparenza stabiliti per la valutazione del p
 * **Efficienza di Sviluppo:** Impiegato per ridurre il boilerplate code, consentendo di focalizzare l'attenzione sulla logica architetturale e sull'applicazione dei principi SOLID.
 
 ### **Gemini (Google)**
-* **Debug e Gestione Errori:** Utilizzato per analizzare stack trace e chiarire eccezioni di compilazione/runtime (gestione degli import del package it.unicam.cs.mpgc.rpg130324`, configurazione dei moduli JavaFx e dipendenze Jackson all'interno del file `pom.xml` Maven, risoluzione dei path degli asset).
+* **Debug e Gestione Errori:** Utilizzato per analizzare stack trace e chiarire eccezioni di compilazione/runtime (gestione degli import del package it.unicam.cs.mpgc.rpg130324`, configurazione dei moduli JavaFx e dipendenze Jackson, risoluzione dei path degli asset).
 * **Revisione Architetturale e Refactoring:** Consultato per validare la separazione delle responsabilità tra Model, View e Controller, implementare copie difensive in GameMap e l'impostazione della persistenza dei dati (JSON).
 * **Bozze Algoritmiche:** Impiegato per confrontarsi sulla stesura iniziale della logica del loop di combattimento temporizzato in `CombatController` (tramite `Timeline` e intervalli di 0.5s o 1s), sulla gestione delle collisioni e sulla logica di lettura/scrittura su file JSON (`SaveManager`).
 
