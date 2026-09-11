@@ -17,7 +17,7 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
     - `Enemy`: Rappresenta le entità nemiche con statistiche , percorsi delle risorse visive e intervalli di attacco.
     - `SaveData`: Data Transfer Object (DTO) immutabile che modella i dati statistici delle partite da salvare.
     - `SaveManager`: Classe di utilità che gestisce le operazioni di lettura e scrittura sul file Json per la persistenza dei dati di gioco. 
-- `GameMap`: Classe che gestisce la griglia 10x10, la validazione dei movimenti, le collisioni, i confini e le condizioni di vittoria. Applica copie difensive per proteggere lo stato interno (Encapsulation).
+    - `GameMap`: Classe che gestisce la griglia 10x10, la validazione dei movimenti, le collisioni, i confini e le condizioni di vittoria. Applica copie difensive per proteggere lo stato interno (Encapsulation).
 * **Enumeratori:**
     - `EnemyType`: Enumeratore che tiene conto di tutti i tipi di nemici presenti all'interno del gioco.
     - `CellType`: Enumeratore che tiene conto di tutti i tipi di celle (`HERO`, `HOUSE`, `HERO`,...).
