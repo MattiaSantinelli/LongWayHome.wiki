@@ -23,6 +23,6 @@ Il progetto è stato sviluppato in conformità con i requisiti del corso di *Met
 * **Interfaccia grafica e Persistenza:** Presenza di una UI per l'interazione dell'utente e di un sistema di salvataggio/caricamento permanente dei dati (tramite classifica).
 * **Estendibilità Future Release:** Architettura predisposta per facilitare l'integrazione di nuove funzionalità e la portabilità su più dispositivi.
 * **Gestione delle Consegne e Build System:**
-    - Package obbligatorio: it.unicam.cs.mpgc.rpg<matricola>.
-    - Progetto gestito tramite Gradle con supporto ai comandi ./gradlew build e ./gradlew run da qualsiasi terminale.
+    - Package obbligatorio: `it.unicam.cs.mpgc.rpg<matricola>`.
+    - Progetto gestito tramite Gradle con supporto ai comandi `./gradlew build` e `./gradlew run` da qualsiasi terminale.
     - Repository GitHub pubblico contenente il codice sorgente.
