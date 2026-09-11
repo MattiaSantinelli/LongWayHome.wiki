@@ -43,3 +43,25 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
 ---
 
 ## 2. Principi SOLID e Design Pattern Applicativi
+
+### **Single Responsability Principle (SRP)**
+Ogni classe risponde ad un'unica responsabilità ben definita.
+* `SaveManager` si occupa unicamente della persistenza su file JSON.
+* `GameMap` è responsabile soltanto della logica spaziale e delle regole di posizionamento sulla scacchiera. 
+* `GameView` si limita alla gestione dei componenti visivi JavaFx senza calcolare esiti o stati. 
+
+### **Open/Closed Principle (OCP)**
+L'architettura è aperta alle estensioni ma chiusa alle modifiche. 
+* L'aggiunta di una nuova tipologia di nemico non richiede modifiche alle classi `Enemy`, `GameMap` o `CombatController`. E' sufficiente aggiungere una costante all'enum `EnemyType` specificando nome, HP, attacco, cooldown, colore glow e icona.
+
+### **Liskov Substitution Principle (LSP)**
+* Le classi `Hero` ed `Enemy` derivano dalla classe astratta `Character`. Entrambe possono essere utilizzate in modo polimorfico in tutti i contesti che richiedono un'entità dotata di gestione della salute e calcolo del danno.
+
+### **Interface Segregation & Encapsulation** 
+* **Copie Difensive:** La classe `GameMap` non espone mai la matrice interna originale. Il metodo `getGrid()` restituisce una copia difensiva della griglia per impedire che classi esterne modifichino lo stato della mappa senza passare dai metodi di movimento validati.
+* **Disaccoppiamento tramite Callback:** L'uso dei tipi funzionali `Consumer<String>` e `Runnable` per la gestione degli eventi elimina ogni dipendenza diretta tra la View e il Controller.
+
+### **Design Pattern Utilizzati**
+* **Model-View-Controller (MVC):** Pattern architetturale primario.
+* **Data Transfer Object (DTO):** La classe `SaveData` viene usata per trasferire i dati di gioco allo strato di persistenza JSON.
+* **Observer / Callback Pattern:** Implementato tramite l'associazione di listener lambda (`setOnMoveListener`, `setOnPlayAgainListener`) tra View e Controller.
