@@ -7,17 +7,17 @@ In conformità con i requisiti di trasparenza stabiliti per la valutazione del p
 ## 1. Strumenti Utilizzati e Ambiti di Applicazione
 
 ### **ChatGPT (OpenAI)**
-* **Supporto Teorico e Concettuale:** Utilizzato come risorsa di affiancamento per approfondire la corretta applicazione del pattern **MVC (Model-View-Control)**, le best practice di disaccoppiamento dei componenti e la gestione degli eventi in ambiente JavaFx.
+* **Supporto Teorico e Concettuale:** Utilizzato come risorsa di affiancamento per approfondire la corretta applicazione del pattern **MVC (Model-View-Control)**, le best practice di disaccoppiamento dei componenti, la separazione tra View e Controller tramite listener/callback e la gestione degli eventi asincroni in ambiente JavaFx.
 * **Generazione ai Asset Grafici:** Impiegato per la creazione delle risorse visive del gioco, tra cui gli sfondi della griglia e le illustrazioni dei personaggi (Eroe, Goblin, Gigante, Strega, Mago, Drago).
 
-### **GitHub Copilot (Google)**
+### **GitHub Copilot (GitHub/OpenAI)**
 * **Autocompletamento del Codice:** Utilizzato all'interno dell'IDE per velocizzare la stesura di blocchi di codice ripetitivi (getter, setter, costruttori e strutture dati di base).
 * **Efficienza di Sviluppo:** Impiegato per ridurre il boilerplate code, consentendo di focalizzare l'attenzione sulla logica architetturale e sull'applicazione dei principi SOLID.
 
 ### **Gemini (Google)**
-* **Debug e Gestione Errori:** Utilizzato per analizzare stack trace, chiarire errori di compilazione/runtime (gestione import, dipendenze Gradle, eccezioni di I/O).
-* **Revisione Architetturale e Refactoring:** Consultato per validare l'organizzazione dei package, la separazione delle responsabilità tra Model, View e Controller, e l'impostazione della persistenza dei dati (JSON).
-* **Bozze Algoritmiche:** Impiegato per la stesura iniziale della logica dei timer di combattimento (`Timeline`), della gestione dello stato di gioco e del sistema di lettura/scrittura della classifica (`SaveManager`).
+* **Debug e Gestione Errori:** Utilizzato per analizzare stack trace e chiarire eccezioni di compilazione/runtime (gestione degli import del package it.unicam.cs.mpgc.rpg130324`, configurazione dei moduli JavaFx e dipendenze Jackson all'interno del file `pom.xml` Maven, risoluzione dei path degli asset).
+* **Revisione Architetturale e Refactoring:** Consultato per validare la separazione delle responsabilità tra Model, View e Controller, implementare copie difensive in GameMap e l'impostazione della persistenza dei dati (JSON).
+* **Bozze Algoritmiche:** Impiegato per confrontarsi sulla stesura iniziale della logica del loop di combattimento temporizzato in `CombatController` (tramite `Timeline` e intervalli di 0.5s o 1s), sulla gestione delle collisioni e sulla logica di lettura/scrittura su file JSON (`SaveManager`).
 
 ---
 
