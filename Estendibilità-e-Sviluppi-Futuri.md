@@ -8,11 +8,11 @@ La progettazione dell'applicazione è stata guidata dall'obiettivo di garantire 
 
 ### **Introduzione di Nuovi Elementi sulla Mappa**
 Grazie all'uso dell'enum `EnemyType`, l'aggiunta di una nuova tipologia di nemico non richiede modifiche alla classe `Enemy` o al motore di combattimento `CombatController`:
-    - E' sufficiente aggiungere una nuova voce all'enumeratore (es. _`SCHELETRO`_, _`ORCO`_,..) specificando nome, punti vita base, forza d'attacco, tempo di cooldown, percorso dell'immagine e colore dell'effetto visivo (glow).
+    - E' sufficiente aggiungere una nuova voce all'enumeratore (es. _`SCHELETRO`_, _`ORCO`_) specificando nome, punti vita base, forza d'attacco, tempo di cooldown, percorso dell'immagine e colore dell'effetto visivo (glow).
     - E' necessario aggiungere il nuovo tipo di nemico anche nell'enumeratore `CellType` che tiene conto di tutti i tipi che una cella può assumere.
 
 ### **Espansione della Mappa e Nuovi Oggetti Interattivi**
-La matrice di gioco in `GameMap` è disaccoppiata dalla visualizzazione grafica in `GameView`. Ciò rende immediata l'introduzione di nuovi tipi di caselle (es. _Casse del tesoro_, _Pozioni di cura_, _Trappole, _Monete_): 
+La matrice di gioco in `GameMap` è disaccoppiata dalla visualizzazione grafica in `GameView`. Ciò rende immediata l'introduzione di nuovi tipi di caselle (es. _Casse del tesoro_, _Pozioni di cura_, _Trappole_, _Monete_): 
 * E' sufficiente estendere l'enum `CellType` e aggiungere la relativa gestione della collisione nel metodo di controllo dei movimenti all'interno del `GameController`.
 
 ---
