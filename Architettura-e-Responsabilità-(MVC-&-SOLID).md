@@ -17,10 +17,10 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
     - `Enemy`: Rappresenta le entità nemiche con statistiche , percorsi delle risorse visive e intervalli di attacco.
     - `SaveData`: Data Transfer Object (DTO) immutabile che modella i dati statistici delle partite da salvare.
     - `SaveManager`: Classe di utilità che gestisce le operazioni di lettura e scrittura sul file Json per la persistenza dei dati di gioco. 
-- `GameMap`: Classe che si occupa di gestire la creazione della mappa da gioco, della generazione dei nemici su di essa e del movimento dell'Eroe.
+- `GameMap`: Classe che gestisce la griglia 10x10, la validazione dei movimenti, le collisioni, i confini e le condizioni di vittoria. Applica copie difensive per proteggere lo stato interno (Encapsulation).
 * **Enumeratori:**
     - `EnemyType`: Enumeratore che tiene conto di tutti i tipi di nemici presenti all'interno del gioco.
-    - `CellType`: Enumeratore che tiene conto di tutti i tipi di celle.
+    - `CellType`: Enumeratore che tiene conto di tutti i tipi di celle (`HERO`, `HOUSE`, `HERO`,...).
 
 ### **View**
 * **Responsabilità:** Gestisce la resa visiva dei componenti grafici JavaFx, i layout e l'interazione diretta con l'utente.
@@ -37,8 +37,8 @@ La struttura del progetto si articola nei tre componenti principali dell'archite
 * **Responsabilità:** Agisce da coordinatore (ponte) tra il Model e le View.
 * **Gestione Flusso:** Intercetta gli eventi sollevati dalla View, aggiorna gli stati interni del Model, gestisce i timer di gioco (`Timeline`) e determina il passaggio tra le varie schermate (`Stage`).
 * **Classi principali:**
-    - `GameController`: Orchestrazione principale del gioco, gestione del flusso da gioco, controllo timer.
-    - `CombatController`: Controller che si occupa di gestire il combattimento tra Eroe e Nemici.
+    - `GameController`: Gestisce l'avvio dell'applicazione, il ciclo di esplorazione della mappa, il tracciamento del tempo di gioco e il passaggio tra le varie schermate.
+    - `CombatController`: Gestisce il loop di combattimento temporizzato, calcolando i cooldown di attacco del nemico, gestendo gli input di attacco/difesa dell'Eroe e decretando l'esito dello scontro.
 
 ---
 
